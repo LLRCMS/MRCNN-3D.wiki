@@ -17,8 +17,3 @@ export OMP_NUM_THREADS USE_SIMPLE_THREADED_LEVEL3
 ```
 nvidia-smi
 ```
-
-```
-No language indicated, so no syntax highlighting. 
-But let's throw in a <b>tag</b>.
-```

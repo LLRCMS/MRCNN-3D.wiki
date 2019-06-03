@@ -1,2 +1,2 @@
 * [Generalities](dev-generalities)
-* [model](dev-model)
+* [Model](dev-model)

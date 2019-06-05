@@ -7,6 +7,7 @@ module load python/3.6.3
 ```
 
 ## Run
+Very important to limit the number of threads:
 ```
 USE_SIMPLE_THREADED_LEVEL3=1
 OMP_NUM_THREADS=10
@@ -16,4 +17,7 @@ export OMP_NUM_THREADS USE_SIMPLE_THREADED_LEVEL3
 ## Useful commands
 ```
 nvidia-smi
+module avail
+module list
+
 ```

@@ -2,7 +2,6 @@
 ```
 module use /opt/exp_soft/vo.gridcl.fr/software/modules
 module use /opt/exp_soft/vo.llr.in2p3.fr/modulefiles
-
 module load tensorflow-gpu/1.13.1-py36-cuda-10.0-cudnn-7.5
 module load python/3.6.3
 ```

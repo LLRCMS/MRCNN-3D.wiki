@@ -13,6 +13,6 @@ All this step must be debugged (run test) before to start another step
 3. MaskRCNN module
    Finish the implementation. More a FC network to implement
 
-4. Inference/detection
+4. Inference/detection  
    Finish the job
    Test on Shapes3D 

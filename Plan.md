@@ -10,7 +10,7 @@ All this step must be debugged (run test) before to start another step
    * ROI - part 2 `DetectionTargetLayer`  
    After several layers of filtering the `roi` tensors must be check to validate this part
    
-3. MaskRCNN module
+3. MaskRCNN module  
    Finish the implementation. More a FC network to implement
 
 4. Inference/detection  

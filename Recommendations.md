@@ -6,4 +6,4 @@ Our **high priority** is to get a 3D implementation as quicly as possible withou
 * USE_MINI_MASK=False
 * USE_RPN_ROIS=True (when False it is used to debug with external ROIs)
 * random_rois = 0,  especially in `data_generator` (random rois are used to debug)
-* RPN_ANCHOR_RATIOS: in 3D we will only consider anchor with the symmetry : b*a*a for [Z, Y, X] shape ( symmetry along Z) 
+* RPN_ANCHOR_RATIOS: in 3D we will only consider anchor with the symmetry : `b*a*a` for [Z, Y, X] shape ( symmetry along Z) 

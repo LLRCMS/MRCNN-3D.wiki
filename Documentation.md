@@ -5,6 +5,6 @@
   * https://github.com/multimodallearning/pytorch-mask-rcnn
 
 * More formal (the MaskRCNN authors):
- * https://www.slideshare.net/windmdk/mask-rcnn
- * https://arxiv.org/abs/1703.06870
+  * https://www.slideshare.net/windmdk/mask-rcnn
+  * https://arxiv.org/abs/1703.06870
 

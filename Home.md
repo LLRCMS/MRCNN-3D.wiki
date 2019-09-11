@@ -1,7 +1,6 @@
 Welcome to the MRCNN-3D wiki
-
+ * [Documentation](Documentation)
  * [Developing guidelines](Guidelines) 
- * [Using ACP platform](ACP)
- * [Developing notes](dev-notes)
+
 
 

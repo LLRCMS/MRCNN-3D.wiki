@@ -8,7 +8,8 @@ All this step must be debugged (run test) before to start another step
    * RPN
    * ROI - part 1 `ProposalLayer`
    * ROI - part 2 `DetectionTargetLayer`  
-   After several layers of filtering the `roi` tensors must be check to validate this part
+   After several layers of filtering the `roi` tensors must be check to validate this part. This part will need a NMS 
+   kernel which is not implemented in 3D (in 2D exits with Keras)
    
 3. MaskRCNN module  
    Finish the implementation. More a FC network to implement

@@ -3,7 +3,7 @@
 ### Easy to read (to get the ideas), blogs, ... :
  * RCNN (without mask/segmentation): https://medium.com/@fractaldle/mask-r-cnn-unmasked-c029aa2f1296
 
-### Other implementation, 
+### Other implementations 
 Only to help with Keras and TF Matterport implementation:
  * PyTorch : https://github.com/multimodallearning/pytorch-mask-rcnn
 
